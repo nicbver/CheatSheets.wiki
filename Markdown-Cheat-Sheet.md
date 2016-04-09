@@ -24,6 +24,7 @@ Note that there is also a Cheatsheet specific to Markdown Here if that's what yo
 
 ## Headers
 
+```html
 # H1
 ## H2
 ### H3
@@ -38,6 +39,7 @@ Alt-H1
 
 Alt-H2
 ------
+```
 H1
 H2
 
