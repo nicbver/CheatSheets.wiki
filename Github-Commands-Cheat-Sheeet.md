@@ -1,3 +1,5 @@
+# **git init**
+
 Initialize the local directory as a Git repository.
 
 ```
@@ -8,6 +10,8 @@ Creates a new local repository with the specified
 
 ---
 
+# **git add**
+
 Add the files in your new local repository. This stages them for the first commit.
 
 ```
@@ -16,6 +20,5 @@ git add .
 ```
 
 ---
-
 
 
